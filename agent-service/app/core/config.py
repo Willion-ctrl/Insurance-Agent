@@ -27,7 +27,7 @@ class DatabaseSettings(EnvSettings):
     port: int = Field(alias="DB_PORT", default=5432)
     name: str = Field(alias="DB_NAME", default="insurance")
     user: str = Field(alias="DB_USER", default="insurance")
-    password: str = Field(alias="DB_PASSWORD", default="insurance123")
+    password: str = Field(alias="DB_PASSWORD")
     echo: bool = Field(alias="DB_ECHO", default=False)
     pool_size: int = Field(alias="DB_POOL_SIZE", default=5)
     max_overflow: int = Field(alias="DB_MAX_OVERFLOW", default=10)
