@@ -1,6 +1,8 @@
 # 安心保智能保险顾问
 
-基于 FastAPI、LangChain / LangGraph、Milvus、PostgreSQL 和 React 的教学项目，覆盖保险咨询、条款问答、保单与理赔查询、多用户认证和演示订购。
+面向保险服务场景的全栈 AI Agent 教学项目，基于 Python、FastAPI、LangChain / LangGraph 和 React 构建，覆盖产品咨询与推荐、保险条款问答、保单查询、理赔进度查询及演示订购。
+
+项目通过 LangGraph 编排业务工作流，结合 MinerU 文档解析、阿里云百炼向量模型、Milvus 混合检索与重排，实现父子块 RAG 条款检索。使用 PostgreSQL 保存对话状态与用户业务记录，支持多用户注册登录、SSE 流式回复，以及跨会话查询已确认的演示订购。订购流程包含报价、用户确认、订单查询与取消，全部为教学演示，未支付、未承保。
 
 ## 功能
 
